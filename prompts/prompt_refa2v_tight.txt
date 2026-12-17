@@ -1,0 +1,21 @@
+subject_definitions:
+<Picture 1> serves as the visual and shot-planning reference for [Shot 1], establishing A vertical tight close-up from approximately eye height, subject centered. A warm-toned interior is behind her: a pale wall with a few soft prints and dark wooden furniture, lit by soft indoor daylight.; it is not a literal video frame.
+<Subject 1> is defined as the person in <Picture 1>: A young girl with long light-brown hair, small pink and white flower ornaments and pale ribbons at both sides of her hair. She wears a pale blue sleeveless dress with a small floral print. Both hands are clasped together under her chin, forearms low in the frame. She holds no object and there are no flowers in the foreground.
+<Audio 1> is the complete source audio reused 1:1 as the target video's complete final audio track; it is a real human speaking Chinese with a mid-high-pitched voice.
+
+summary:
+[reference generation + audio reuse] A vertical tight close-up frames <Subject 1> in a pale blue floral dress with her hands clasped under her chin. <Subject 1> speaks in the fixed composition, with <Picture 1> directing visual staging and composition and <Audio 1> reused 1:1 as the final soundtrack.
+
+retention_analysis:
+<Picture 1> (shot-planning reference for [Shot 1]): fully_preserved - the framing, subject placement, background and lighting remain consistent; it is not a literal frame.
+<Subject 1> (appears in [Shot 1]): fully_preserved - facial identity, hair, outfit, accessories and the clasped-hand pose describe the reference.
+<Audio 1>: fully_copy - the target video's final audio track is the reference audio reused 1:1.
+
+detailed_description:
+[Shot 1] Static Shot. A vertical tight close-up, subject centered, both hands clasped under her chin. <Subject 1> speaks with lip motion and facial timing fully synchronized to <Audio 1>, reproducing the exact speech from that track. She keeps her hands clasped and her head steady; only her face and lips move naturally. No camera move, no zoom out, no cut, and no new subject or object enters the frame.
+
+overall_soundscape:
+Quiet indoor room tone sits beneath clear close-miked speech, with no music.
+
+non_diegetic_music:
+N/A

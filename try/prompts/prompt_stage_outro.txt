@@ -1,0 +1,23 @@
+subject_definitions:
+<Picture 1> serves as the shot-planning and staging reference for [Shot 1]: a vertical three-quarter-body stage shot where the subject stands just right of center, the top sixth of the frame is a bank of hanging spotlights casting vertical beams, her trousers run off the bottom edge, and a violet-lit stage with a blurred drummer and bass player recedes behind her. It defines framing, wardrobe, pose and stage lighting only; it is not a literal video frame.
+<Picture 2> is the facial identity reference for <Subject 1>. It shows her face at close range and is the sole source for her facial features: the exact bone structure, the defined jaw and full cheeks, the narrow eye shape with heavy lash lines, the straight nose bridge, the clear lip line and the skin texture with visible pores.
+<Subject 1> is the woman in <Picture 1> wearing the face of the woman in <Picture 2>: long straight black hair parted in the middle and falling in front of both shoulders, red lipstick, long slim silver drop earrings, and a tailored silver satin suit — a fitted long blazer with peak lapels, a deep V opening above a satin waistcoat, a thin black belt at the waist, and straight satin trousers. Both hands rest on the shaft of a tall silver microphone stand, her right hand gripping the body of the microphone at chin level and her left hand lower on the shaft, the microphone head held just in front of her lips without touching her cheek or jaw, so her eyes, brows and cheeks stay completely unobstructed. Her chin is slightly lifted and her gaze is directed forward and slightly to the left with relaxed half-open eyelids.
+<Audio 1> is the tail end of the song after the last vocal has finished: no lead vocal, no lyrics and no singing anywhere in it, only the decaying room tone of the empty stage — a faint low-frequency rumble fading toward silence.
+
+summary:
+[reference generation + audio reuse] A vertical three-quarter-body stage shot holds <Subject 1> in a silver satin suit at her microphone in the quiet moment after the song has ended. <Picture 1> fixes the crop, wardrobe, pose and stage, <Picture 2> fixes her face, and <Audio 1> is reused 1:1 as the final soundtrack: a silent stage tail with no vocal at all.
+
+retention_analysis:
+<Picture 1> (shot-planning reference for [Shot 1]): fully_preserved - the crop, subject placement, spotlight beams, violet stage, blurred band and wardrobe remain consistent; it is not a literal frame.
+<Picture 2> (facial identity reference for <Subject 1>): fully_preserved - bone structure, jaw, cheek volume, eye shape, brow line, nose bridge, lip line and skin texture are carried over exactly.
+<Subject 1> (appears in [Shot 1]): fully_preserved - hair, earrings, suit, both hands on the stand and the lifted chin describe <Picture 1>, while the face follows <Picture 2>.
+<Audio 1>: fully_copy - the target video's final audio track is the reference audio reused 1:1; it contains no vocal and no lyrics.
+
+detailed_description:
+[Shot 1] Static Shot. A vertical three-quarter-body stage shot, the subject just right of center, both hands resting on the microphone stand with the gripping hand kept below her chin. The framing holds exactly as in <Picture 1> for the whole shot: the same scale, the same head height below the spotlight bank, the same placement, with the trousers running off the bottom edge. Her face keeps the exact identity, bone structure and skin texture of <Picture 2> throughout — both eyes, brows and cheeks unobstructed, the microphone head in front of her lips and never against her face. Because <Audio 1> carries no vocal and no lyrics at all, <Subject 1> never opens her mouth to sing: her lips stay closed and relaxed for the entire shot. This is the quiet closing moment of the performance: she breathes slowly through her nose, her chest rises and falls gently, she nods her head almost imperceptibly with the fading rhythm, sways her shoulders very slightly once or twice, then settles into stillness while her gaze keeps the same relaxed half-open direction as in <Picture 2>. A few strands of hair drift at her temples, specular highlights slide across the satin lapels as the beams shift, and she blinks naturally, while her face, hair, suit and the stage behind her stay completely unchanged.
+
+overall_soundscape:
+No music and no vocal: only the quiet room tone of an empty stage after a song — a faint low-frequency stage rumble decaying into silence.
+
+non_diegetic_music:
+No additional music is added; the soundtrack is <Audio 1> reused 1:1.

@@ -1,0 +1,22 @@
+# 产物与中间文件（正式 out/ 与归档 try/out/ 都不进版本库）
+out/*
+!out/.gitkeep
+try/out/
+*_work/
+*.mp4
+*.png
+*.wav
+*.log
+*.miora
+
+# 运行时目录
+jobs/*
+!jobs/.gitkeep
+uploads/*
+!uploads/.gitkeep
+config/*
+!config/.gitkeep
+
+# Python
+__pycache__/
+*.pyc

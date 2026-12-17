@@ -1,0 +1,23 @@
+subject_definitions:
+<Picture 1> serves as the shot-planning and staging reference for [Shot 1]: a vertical back view from behind the subject, seen from hip height, she stands center frame facing away toward the audience, her head slightly turned to her left. Her long voluminous black hair falls in soft waves past her shoulder blades. She wears a silver metallic satin suit — a fitted blazer cinched with a thin black belt at the waist and a satin skirt. Her right arm is raised holding a dark handheld microphone up near her lips, while a slim microphone stand pole rises in front of her. Two bright white spotlight heads hang from the top rig with volumetric beams sweeping down through stage haze, the audience fills the background as a blurred crowd holding glowing light sticks, and the overall lighting is violet-purple stage light. It defines framing, wardrobe, pose, lighting and background only; it is not a literal video frame.
+<Picture 2> is the facial identity reference for <Subject 1>. It shows her face at close range and is the sole source for her facial features: the exact bone structure, the defined jaw and full cheeks, the narrow eye shape with heavy lash lines, the straight nose bridge, the clear lip line and the skin texture with visible pores.
+<Subject 1> is the woman in <Picture 1> wearing the face of the woman in <Picture 2>: long black hair in soft heavy waves, a silver metallic satin blazer with a thin black belt and satin skirt, holding a handheld microphone in her raised right hand near her lips, standing behind a slim mic stand, back to the camera and facing the audience.
+<Audio 1> is a continuing section of the same rock song, starting mid-performance: a real human singing a melodic lead vocal over a driving music backing.
+
+summary:
+[reference generation + audio reuse] A vertical back-view stage shot frames <Subject 1> from behind in a silver satin suit, handheld microphone raised to her lips as she faces the audience under violet spotlights. <Picture 1> fixes the crop, pose, lighting and crowd background, <Picture 2> fixes her face for any glance of her profile, and <Audio 1> is reused 1:1 as the final soundtrack.
+
+retention_analysis:
+<Picture 1> (shot-planning reference for [Shot 1]): fully_preserved - the back-view crop, the wavy black hair, the silver satin suit with black belt, the raised handheld microphone, the mic stand pole, the spotlight beams, the blurred light-stick crowd and the violet tone remain consistent; it is not a literal frame.
+<Picture 2> (facial identity reference for <Subject 1>): fully_preserved - bone structure, jaw, cheek volume, eye shape, brow line, nose bridge, lip line and skin texture are carried over exactly whenever her profile or a turn of the head is visible.
+<Subject 1> (appears in [Shot 1]): fully_preserved - hair waves, suit, belt, raised mic hand and back-view stance describe <Picture 1>, while the face follows <Picture 2>.
+<Audio 1>: fully_copy - the target video's final audio track is the reference audio reused 1:1.
+
+detailed_description:
+[Shot 1] Static Shot. A vertical back view from behind <Subject 1> at hip height, she center frame facing the audience, her head keeping the same slight turn to her left for the whole shot: the same scale, the same placement, the same spotlight beams sweeping through the haze, the same blurred crowd of light sticks behind her. Her long black hair keeps its soft heavy waves moving gently with her motion. Wherever a lead vocal is audible in <Audio 1>, <Subject 1> sings it into the handheld microphone: her right hand holding the mic moves subtly with the phrasing, her shoulders and torso sway gently with the beat, her head nods slightly on stronger beats and lifts a touch on high phrases, and the profile of her face — when it becomes visible in the turn — keeps the exact identity and skin texture of <Picture 2>. Where the audio carries only instrumental backing, she holds the mic close and sways quietly, breathing with the music. The audience in the background stays a blurred field of softly drifting light sticks, bokeh glowing and dimming with the rhythm, while her hair, suit and the violet lighting stay completely unchanged.
+
+overall_soundscape:
+A close-miked lead vocal sits on top of a driving rock backing, with a large live-room ambience, faint crowd air and stage-floor low-frequency resonance beneath.
+
+non_diegetic_music:
+The music backing audible in <Audio 1> is part of the reused track; no additional music is added.

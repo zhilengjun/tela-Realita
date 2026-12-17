@@ -1,0 +1,26 @@
+# 填写说明：把【】里的中文替换为你的实际描述；保留英文结构头与 <Picture 1> / <Subject 1> / <Audio 1> 等标签、固定句式。只用 <Picture 1> 单参考图，不要写其他 Picture 编号。
+
+subject_definitions:
+<Picture 1> serves as the only visual and shot-planning reference for [Shot 1], establishing 【景别 + 人物位置 + 构图边界（哪部分出画）+ 背景 + 光线】 and 【发色发型 / 服饰逐件写清剪裁颜色材质 / 配饰 / 手持物与握持位置】; it is not a literal video frame.
+<Subject 1> is the person in <Picture 1>, including the face in <Picture 1>: 【发型 / 发色 / 服饰逐件写清剪裁颜色材质 / 配饰 / 手持物与握持位置】. 遮挡关系写明：麦克风头在唇前、不接触脸颊与下颌，眼眉脸颊全程无遮挡.
+<Audio 1> is 【① 整轨复用："the complete source audio reused 1:1 as the target video's final audio track" / ② 仅音色参考："the reference audio for vocal timbre, the original signal is NOT copied" —— 二选一，删掉另一个】.
+
+summary:
+[reference generation + audio reuse] 【一句话概括：谁在什么构图里做什么；Picture 1 定画面与脸，Audio 1 定音轨。音色参考模式把 audio reuse 改成 audio reference】.
+
+retention_analysis:
+<Picture 1> (shot-planning and identity reference for [Shot 1]): fully_preserved - 【构图、人物位置、背景、光线、脸部五官和皮肤质感全程一致；不是 literal 帧】.
+<Subject 1> (appears in [Shot 1]): fully_preserved - 【发型、服装、配饰、姿态保持；脸按 Picture 1】.
+<Audio 1>: 【fully_copy（整轨复用）/ reference（仅音色参考），与上面二选一对应】.
+
+detailed_description:
+[Shot 1] Static Shot. 【景别、人物位置、手部姿态】，全程保持与 <Picture 1> 相同的 scale / head height / placement，出画边界一致.
+脸部全程保持 <Picture 1> 的 identity 与皮肤质感，眼睛、眉毛、脸颊无遮挡，麦克风头在唇前且不贴脸.
+【音频行为三选一：① 整轨复用+唱歌 → "Wherever a lead vocal is audible → 张口唱，唇颌随旋律开合；instrumental only → 闭嘴，用呼吸 / 点头 / 摆肩表演"；② 对白 → "speaks in sync with <Audio 1>, reproducing the exact speech"；③ 新台词音色参考 → "<d>[Chinese] 你的台词</d>"】.
+No camera move, no zoom, no cut, no new subject enters the frame. face, hair, outfit and background stay completely unchanged. 【否定句只写一次，别用正面描述复述否定】
+
+overall_soundscape:
+【环境声，如 quiet indoor room tone / close-miked vocal over music backing. 注：Ref2VA / RefA2V 模式会按这段实际生成音频】.
+
+non_diegetic_music:
+N/A 【或写具体配乐；音轨自带音乐时写 "The music in <Audio 1> is part of the reused track; no additional music is added"】.

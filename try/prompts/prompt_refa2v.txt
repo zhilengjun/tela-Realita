@@ -1,0 +1,22 @@
+subject_definitions:
+<Picture 1> serves as the visual and shot-planning reference for [Shot 1], establishing Horizontal medium close-up, subject right of center. A pale wall with small prints and a dark radio are behind her under warm yellow light.; it is not a literal video frame.
+<Subject 1> is defined as the person in <Picture 1>: She looks down toward flowers with a composed expression and long dark hair. A pale floral sleeveless dress with pink ribbon and light-colored hair ribbons. Her left hand appears to support the bouquet low in the frame; her raised right fingertips are near a white flower. A bouquet of pale orange and white flowers is in front of her.
+<Audio 1> is the reference audio track providing <Subject 1> (S1)'s vocal timbre, characterized by a mid-high-pitched voice; the original signal is not copied.
+
+summary:
+[reference generation + audio reference] A horizontal medium close-up frames <Subject 1> in a floral sleeveless dress beside a bouquet and a dark radio. <Subject 1> speaks in the fixed composition, with <Picture 1> directing visual staging and composition and <Audio 1> providing vocal reference without copying the original signal.
+
+retention_analysis:
+<Picture 1> (shot-planning reference for [Shot 1]): fully_preserved - the framing, subject placement, background and lighting remain consistent; it is not a literal frame.
+<Subject 1> (appears in [Shot 1]): fully_preserved - facial identity, hair, outfit, accessories, initial hand positions describe the reference pose.
+<Audio 1>: reference - vocal timbre and natural cadence guide the newly written target dialogue while the original signal is not copied.
+
+detailed_description:
+[Shot 1] Static Shot. Horizontal medium close-up, subject right of center. She looks down toward flowers with a composed expression and long dark hair. A pale floral sleeveless dress with pink ribbon and light-colored hair ribbons. Her left hand appears to support the bouquet low in the frame; her raised right fingertips are near a white flower. A pale wall with small prints and a dark radio are behind her under warm yellow light.
+ <Subject 1> (S1) speaks with lip motion and facial timing fully synchronized to <Audio 1>, preserving the exact speech from that track.
+
+overall_soundscape:
+Quiet indoor room tone sits beneath clear close-miked speech, with no music.
+
+non_diegetic_music:
+N/A

@@ -1,0 +1,23 @@
+subject_definitions:
+<Picture 1> serves as the shot-planning and staging reference for [Shot 1]: a vertical chest-up stage shot, the subject center frame facing the camera, her head tilted slightly and her gaze directed forward to camera-left with relaxed eyelids. Her right hand holds a dark handheld microphone with a silver grille right at her lips, her bent arm crossing her chest, while her left hand rests on the slim chrome pole of a microphone stand. Her long black hair falls in soft heavy waves over both shoulders. She wears a silver metallic satin blazer with a deep V opening and a thin black belt at the waist, with long slim silver fringe drop earrings. The background is a violet-purple stage with soft bokeh light dots and one white spotlight beam sweeping from the upper left through gentle haze. It defines framing, wardrobe, pose, lighting and background only; it is not a literal video frame.
+<Picture 2> is the facial identity reference for <Subject 1>. It shows her face at close range and is the sole source for her facial features: the exact bone structure, the defined jaw and full cheeks, the narrow eye shape with heavy lash lines, the straight nose bridge, the clear lip line and the skin texture with visible pores.
+<Subject 1> is the woman in <Picture 1> wearing the face of the woman in <Picture 2>: long black hair in soft heavy waves, a silver metallic satin blazer with a thin black belt, long silver fringe earrings, her right hand holding the handheld microphone at her lips and her left hand resting on the mic stand pole, chest-up in frame and facing the camera.
+<Audio 1> is a continuing section of the same rock song, starting mid-performance: a real human singing a melodic lead vocal over a driving music backing.
+
+summary:
+[reference generation + audio reuse] A vertical chest-up stage shot frames <Subject 1> in a silver satin suit singing into a handheld microphone she holds at her lips, one hand resting on the mic stand, facing the camera under violet stage light. <Picture 1> fixes the crop, wardrobe, pose, lighting and background, <Picture 2> fixes her face, and <Audio 1> is reused 1:1 as the final soundtrack.
+
+retention_analysis:
+<Picture 1> (shot-planning reference for [Shot 1]): fully_preserved - the chest-up crop, the handheld microphone at her lips, the hand on the stand pole, the wavy hair, the satin suit with black belt, the violet bokeh background and the upper-left beam remain consistent; it is not a literal frame.
+<Picture 2> (facial identity reference for <Subject 1>): fully_preserved - bone structure, jaw, cheek volume, eye shape, brow line, nose bridge, lip line and skin texture are carried over exactly.
+<Subject 1> (appears in [Shot 1]): fully_preserved - hair waves, earrings, suit, belt, raised mic hand and stand hand describe <Picture 1>, while the face follows <Picture 2>.
+<Audio 1>: fully_copy - the target video's final audio track is the reference audio reused 1:1.
+
+detailed_description:
+[Shot 1] Static Shot. A vertical chest-up stage shot, the subject center frame facing the camera, her head keeping the same slight tilt and her gaze the same forward direction toward camera-left for the whole shot: the same scale, the same head height, the same placement, with her torso filling the lower frame. Her right hand keeps the handheld microphone with its silver grille right at her lips, never pressing her cheek or jaw, so both eyes, brows and cheeks stay completely unobstructed; her left hand stays resting on the chrome mic stand pole. Her face keeps the exact identity, bone structure and skin texture of <Picture 2> throughout, with visible pores and fine detail. Wherever a lead vocal is audible in <Audio 1>, <Subject 1> sings it, her lips and jaw moving in full synchronization with the vocal line, the mouth opening on sustained notes and closing on short ones, her head nodding gently on strong beats and lifting a touch on high phrases. Where the audio carries only instrumental backing, her lips stay closed and she keeps performing without singing: she breathes through her nose, sways her shoulders slightly, and holds the mic in place. Her wavy hair shifts naturally at the strands, specular highlights slide across the satin lapels as the beam moves, the bokeh lights behind her glow and dim with the rhythm, and she blinks naturally, while her face, hair, suit and the violet stage behind her stay completely unchanged.
+
+overall_soundscape:
+A close-miked lead vocal sits on top of a driving rock backing, with stage-floor low-frequency resonance and a short indoor reverb tail beneath.
+
+non_diegetic_music:
+The music backing audible in <Audio 1> is part of the reused track; no additional music is added.
